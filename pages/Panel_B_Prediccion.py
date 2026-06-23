@@ -1,9 +1,3 @@
-"""
-PANEL B — ANÁLISIS PREDICTIVO
-Práctica Calificada 2 - Agentes Inteligentes - USIL
-Dataset: House Prices (Kaggle) - Housing.csv
-"""
-
 import streamlit as st
 import pandas as pd
 import numpy as np
